@@ -19,3 +19,16 @@
   Content-Type: application/manifest+json
 /sw.js
   Cache-Control: no-cache
+
+# 1.6 Visor de planos (app en /visor/; índice cifrado datos.bin)
+/visor/
+  Cache-Control: no-cache
+/visor/index.html
+  Cache-Control: no-cache
+/visor/datos.bin
+  Cache-Control: no-cache
+  Content-Type: application/octet-stream
+/visor/assets/*.mjs
+  Content-Type: text/javascript
+/visor/pdfjs/wasm/*.wasm
+  Content-Type: application/wasm
