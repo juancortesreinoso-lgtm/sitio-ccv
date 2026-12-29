@@ -1,0 +1,27 @@
+{
+ "id": "/?app=informe",
+ "name": "Informe diario CCV",
+ "short_name": "Informe diario",
+ "description": "Informe diario de trabajo del contrato: actividades, cantidades, HH e interferencias.",
+ "lang": "es-CL",
+ "start_url": "/?app=informe",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0A1633",
+ "theme_color": "#0A1633",
+ "icons": [
+  {
+   "src": "icons/inf-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icons/inf-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
